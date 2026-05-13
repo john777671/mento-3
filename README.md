@@ -247,3 +247,101 @@ Exemple :
 Dépendance fonctionnelle élémentaire
 
 Une dépendance est élémentaire lorsqu’on ne peut pas la simplifier davantage.
+
+
+<h1>Résumé de la leçon : La recherche de la couverture minimale</h1>
+
+<h1>I. La couverture minimale</h1>
+Définition
+
+La couverture minimale d’un ensemble de dépendances fonctionnelles est le plus petit ensemble de dépendances permettant de retrouver toutes les autres dépendances.
+
+Une couverture minimale :
+
+élimine les dépendances inutiles ;
+conserve les mêmes informations ;
+peut exister sous plusieurs formes.
+Exemple
+
+Pour :
+
+F = {A→B, A→C, B→C, C→B}
+
+Deux couvertures minimales possibles sont :
+
+CM1 = {A→C, B→C, C→B}
+CM2 = {A→B, B→C, C→B}
+Point important
+
+Un ensemble de dépendances fonctionnelles possède :
+
+au moins une couverture minimale ;
+parfois plusieurs couvertures minimales.
+<h1>II. Graphe des dépendances fonctionnelles</h1>
+
+Les dépendances fonctionnelles peuvent être représentées par un graphe orienté :
+
+les nœuds représentent les attributs ;
+les arcs représentent les dépendances fonctionnelles.
+Exemple
+
+Relation :
+
+Voiture(NVH, Marque, Type, Puis, Couleur)
+
+Dépendances :
+
+NVH → Type
+Type → Marque
+Type → Puis
+NVH → Couleur
+
+Le graphe aide à visualiser les liens entre les données.
+
+<h1>III. Le dictionnaire de données</h1>
+Définition
+
+Le dictionnaire de données est un document qui recense et organise toutes les données collectées dans un système d’information.
+
+Il sert à :
+
+standardiser les données ;
+assurer la cohérence ;
+améliorer la qualité des informations.
+Préparation du dictionnaire
+
+L’analyste doit :
+
+collecter les informations existantes ;
+noter les améliorations nécessaires ;
+rechercher de nouvelles données utiles au système informatisé.
+Principe important
+
+Il faut éviter de créer des identifiants inutiles.
+Les nouveaux identifiants doivent être ajoutés seulement lorsqu’ils deviennent nécessaires.
+
+Types de données utilisés
+
+Les données peuvent avoir différents formats :
+
+alphabétique ;
+alphanumérique ;
+numérique ;
+date ;
+logique (Oui/Non, Vrai/Faux).
+
+Contenu du dictionnaire de données
+
+Un dictionnaire de données peut contenir :
+
+le nom de la donnée ;
+son format ;
+sa longueur ;
+son type (élémentaire ou calculé) ;
+les règles de calcul ;
+les règles de gestion ;
+le document source.
+
+Remarque
+E = donnée élémentaire
+C = donnée composée
