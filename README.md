@@ -107,3 +107,143 @@ déploiement.
 6. Maintenance
 correction des erreurs ;
 adaptation aux évolutions de l’entreprise.
+
+
+<h1>Résumé de la leçon 3 : Les notions de base de la méthode MERISE</h1>
+
+**1. Présentation de la méthode MERISE**
+
+Définition
+
+MERISE signifie :
+
+MERISE=Methode d’Etude et de Realisation Informatique pour les Systemes d’Entreprise
+
+C’est une méthode d’analyse et de conception des systèmes d’information.
+Elle permet :
+
+de représenter les données et traitements ;
+de faciliter la communication entre utilisateurs et informaticiens ;
+de mieux organiser la conception d’un SI.
+Principe fondamental
+
+MERISE repose sur la séparation :
+
+des données ;
+des traitements.
+
+
+2. Les cycles de MERISE
+
+MERISE fonctionne selon trois grands cycles.
+
+a) Cycle de vie
+
+Il comprend :
+
+la conception ;
+la réalisation ;
+la maintenance/évolution.
+
+b) Cycle de décision
+
+Chaque étape du projet nécessite des prises de décision importantes :
+
+étude préalable ;
+étude détaillée ;
+réalisation ;
+mise en œuvre.
+
+c) Cycle d’abstraction
+
+Il consiste à commencer par les grandes décisions métier avant les détails techniques.
+
+**4. Les niveaux d’analyse de MERISE**
+
+MERISE distingue plusieurs niveaux d’analyse du SI.
+
+a) Niveau conceptuel
+
+Il répond à la question :
+
+Quoi ?
+
+Il décrit :
+
+les données ;
+les traitements ;
+sans tenir compte des contraintes techniques.
+Modèles utilisés
+MCD : Modèle Conceptuel des Données
+MCT : Modèle Conceptuel des Traitements
+
+b) Niveau organisationnel
+
+Il précise :
+
+qui fait quoi ;
+où ;
+quand.
+Modèles utilisés
+MOD : Modèle Organisationnel des Données
+MOT : Modèle Organisationnel des Traitements
+
+c) Niveau logique
+
+Il répond à la question :
+
+Avec quoi ?
+
+Il reste indépendant :
+
+du matériel ;
+des langages de programmation.
+Modèles utilisés
+MLD : Modèle Logique des Données
+MLT : Modèle Logique des Traitements
+
+d) Niveau physique
+
+Il répond à la question :
+
+Comment ?
+
+Il définit :
+
+le stockage ;
+l’organisation physique ;
+les solutions techniques.
+Modèles utilisés
+MPD : Modèle Physique des Données
+MOPT : Modèle Opérationnel et Physique des Traitements
+
+
+**4. Les dépendances fonctionnelles**
+
+Les dépendances fonctionnelles servent à comprendre les relations entre les données.
+
+Définition
+
+Une donnée B dépend fonctionnellement d’une donnée A si la valeur de A permet de connaître une seule valeur de B.
+
+Notation :
+
+A→B
+
+Exemple
+
+ReferenceProduit→Designation
+
+Cela signifie qu’une référence produit permet de connaître sa désignation.
+
+Dépendance fonctionnelle composée
+
+Elle contient plusieurs attributs.
+
+Exemple :
+
+(NumeroCoureur, NumeroCourse)→Temps
+
+Dépendance fonctionnelle élémentaire
+
+Une dépendance est élémentaire lorsqu’on ne peut pas la simplifier davantage.
