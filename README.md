@@ -345,3 +345,168 @@ le document source.
 Remarque
 E = donnée élémentaire
 C = donnée composée
+
+
+<h1>Résumé de la leçon : La formalisation du Modèle Conceptuel des Données (MCD)</h1>
+
+<h1>I. Les notions liées au MCD</h1>
+
+La méthode MERISE repose sur 3 concepts de base :
+
+l’entité ;
+l’association ;
+la propriété (attribut).
+1. L’entité et la classe d’entité
+Entité
+
+Une entité représente un objet matériel ou immatériel ayant un rôle dans le système d’information.
+
+Exemples :
+
+Client
+Produit
+Fournisseur
+Classe d’entité
+
+Une classe d’entité est un ensemble d’entités de même type.
+
+2. L’identifiant
+
+Chaque entité doit posséder un identifiant permettant de distinguer chaque occurrence.
+
+Exemple
+N°Client identifie l’entité CLIENT.
+Règles importantes
+l’identifiant est unique ;
+il est souvent appelé clé primaire ;
+il est souligné dans le MCD.
+
+3. Les attributs (propriétés)
+
+Une propriété est une information descriptive d’une entité ou d’une association.
+
+Exemples
+
+Pour CLIENT :
+
+Nom
+Prénom
+Sexe
+
+Pour COMMANDE :
+
+DateCommande
+NumBonCommande
+
+4. Règles sur les propriétés
+   
+une propriété doit avoir un nom unique ;
+une propriété ne doit avoir qu’une seule valeur pour chaque occurrence ;
+les noms doivent être au singulier.
+Exemple
+
+On utilise :
+
+DateCommande
+DateFacture
+
+et non simplement « Date » partout.
+
+5. La notion d’occurrence
+
+Une occurrence est un élément particulier appartenant à une entité.
+
+Exemple
+
+Dans l’entité CLIENT :
+
+le client “Kouassi Jean” est une occurrence.
+
+<h1>II. Les associations</h1>
+
+Définition
+
+Une association représente un lien entre plusieurs entités.
+
+Exemples
+un client effectue une commande ;
+une commande concerne un produit.
+
+Le nom d’une association est généralement un verbe.
+
+Règles des associations
+
+une association possède un identifiant formé à partir des identifiants des entités liées ;
+une association peut contenir des propriétés, mais ce n’est pas obligatoire.
+Exemple
+
+L’association « Concerner » peut avoir :
+
+Quantité commandée.
+
+<h1>III. Les cardinalités</h1>
+
+Définition
+
+La cardinalité indique combien de fois une occurrence d’une entité peut participer à une association.
+
+Chaque association possède :
+
+une cardinalité minimale ;
+une cardinalité maximale.
+
+1. Cardinalité minimale
+
+Elle indique le nombre minimum de participations.
+
+Valeurs possibles :
+
+0 : participation facultative ;
+1 : participation obligatoire ;
+n : plusieurs participations obligatoires ;
+une valeur précise.
+
+2. Cardinalité maximale
+
+Elle indique le nombre maximum de participations.
+
+Valeurs possibles :
+
+1 : une seule participation ;
+n : plusieurs participations.
+
+<h1>IV. Classification des associations</h1>
+Association « un à un » (1,1)
+
+Chaque occurrence d’une entité correspond à une seule occurrence de l’autre entité.
+
+Association « un à plusieurs » (1,n)
+
+Une occurrence d’une entité peut être liée à plusieurs occurrences d’une autre entité.
+
+Exemple
+
+un client peut effectuer plusieurs commandes.
+
+Remarque
+
+Ce type d’association ne porte généralement pas de propriétés.
+
+Association « plusieurs à plusieurs » (m,n)
+
+Chaque occurrence peut être liée à plusieurs occurrences de l’autre entité.
+
+Exemple
+
+plusieurs étudiants suivent plusieurs cours.
+
+Ce type d’association peut contenir des propriétés.
+
+Association totale et partielle
+Association totale
+
+Toutes les occurrences participent obligatoirement à l’association.
+
+Association partielle
+
+Certaines occurrences peuvent exister sans participer à l’association.
