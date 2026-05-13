@@ -133,7 +133,7 @@ des données ;
 des traitements.
 
 
-2. Les cycles de MERISE
+**2. Les cycles de MERISE**
 
 MERISE fonctionne selon trois grands cycles.
 
