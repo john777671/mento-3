@@ -75,7 +75,7 @@ le traitement,
 le stockage,
 la transmission des informations.
 
-⚠️ Le système informatique n’est qu’une partie du système d’information.
+ Le système informatique n’est qu’une partie du système d’information.
 
 <h1>5. La démarche par étapes (Méthode MERISE)</h1>
 
